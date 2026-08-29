@@ -2,7 +2,7 @@
 
 A minimal, high-performance Go API starter using the Gin framework. Compiles to a single static binary.
 
-[![Deploy to PandaStack](https://dashboard.pandastack.io/deploy-button.svg)](https://dashboard.pandastack.io/deploy?repo=pandastack-io/golang-gin-starter&type=container&port=8080)
+[![Deploy to PandaStack](https://app.pandastack.ai/deploy-button.svg)](https://app.pandastack.ai/deploy?repo=pandastack-io/golang-gin-starter&type=container&port=8080)
 
 ## Endpoints
 
@@ -30,7 +30,7 @@ go run main.go     # http://localhost:8080
 
 - [Go 1.22](https://go.dev)
 - [Gin](https://gin-gonic.com) — HTTP framework
-- [PandaStack](https://pandastack.io) — container hosting
+- [PandaStack](https://pandastack.ai) — container hosting
 
 ## License
 
